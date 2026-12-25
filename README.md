@@ -16,4 +16,4 @@ die Bahnfahrt bis zum Haltungstrainer mit AirPods.
 ### Womit ich arbeite
 
 **Sprachen:** Python, Swift, JavaScript<br>
-**Werkzeuge:** Git, GitHub Actions, pytest, XCTest, Xcode
+**Werkzeuge:** Git, GitHub Actions, pytest, XCTest
